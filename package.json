@@ -1,0 +1,20 @@
+
+{
+  "name": "finguard-qa-pmo-suite",
+  "version": "1.0.0",
+  "description": "Automated UI/API QA Framework, Data Integrity Auditor, and PMO Release Readiness Gate",
+  "main": "index.js",
+  "scripts": {
+    "test:ui": "npx playwright test tests/auth.spec.js",
+    "test:api": "npx playwright test tests/api.spec.js --project=chromium",
+    "audit": "node audit/dataAudit.js",
+    "pmo:gate": "node pmo/releaseGate.js"
+  },
+  "keywords": ["playwright", "qa-automation", "api-testing", "pmo"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
