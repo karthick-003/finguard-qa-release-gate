@@ -12,11 +12,11 @@ FinGuard is an end-to-end QA framework that automates UI and API tests with Play
 
 **1. NO-GO: default seeded defect batch**
 
-![NO-GO scorecard](docs/images/scorecard-nogo.png)
+![NO-GO scorecard](docs/image/scorecard-nogo.png)
 
 **2. GO: clean batch (`--clean`)**
 
-![GO scorecard](docs/images/scorecard-go.png)
+![GO scorecard](docs/image/scorecard-go.png)
 
 ## Systems Under Test (public practice targets)
 
