@@ -1,6 +1,6 @@
 # FinGuard QA Release Gate
 
-![CI](https://github.com/YOUR-USERNAME/finguard-qa-release-gate/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/karthick-003/finguard-qa-release-gate/actions/workflows/ci.yml/badge.svg)
 
 **UI/API Automation, Data Audit & GO/NO-GO Release Governance**
 
